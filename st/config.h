@@ -96,46 +96,71 @@ unsigned int tabspaces = 8;
 /* bg opacity */
 float alpha = 0.8;
 
-/* Terminal colors (16 first used in escape sequence) */
-static const char *colorname[] = {
-	/* 8 normal colors */
-	"#4319a8",
-	"#cb505c",
-	"#00c89f",
-	"#E59519",
-	"#434f75",
-	"#C06B0F",
-	"#4f8074",
-	"#74f0a9",
+static char *colorname[] = {
+    "#000000", /* black - background */
+    "#ee2625", /* red */
+    "#7fff00",
+    "#d9a441",
+    "#4da6ff",
+    "#b05cff",
+    "#00d9ff",
+    "#e6e6e6",
 
-	/* 8 bright colors */
-	"#4e4371",
-	"#B0E97d",
-	"#057358",
-	"#118b9c",
-	"#00c0e8",
-	"#00c4ec",
-	"#ee6f52",
-	"#00816b",
-
-	[255] = 0,
-
-	/* more colors can be added after 255 to use with DefaultXX */
-	"#cccccc",
-	"#555555",
-	"#008eb6", /* default foreground colour */
-	"black", /* default background colour */
+    "#333333",
+    "#ff3b3b",
+    "#a8ff60",
+    "#ffd166",
+    "#80bfff",
+    "#d18cff",
+    "#66e6ff",
+    "#ffffff"
 };
 
-
-/*
- * Default colors (colorname index)
- * foreground, background, cursor, reverse cursor
- */
-unsigned int defaultfg = 258;
-unsigned int defaultbg = 259;
-unsigned int defaultcs = 256;
+unsigned int defaultfg = 7;
+unsigned int defaultbg = 0;
+unsigned int defaultcs = 1;
 static unsigned int defaultrcs = 257;
+
+/* Terminal colors (16 first used in escape sequence) */
+//static const char *colorname[] = {
+//	/* 8 normal colors */
+//	"#4319a8",
+//	"#cb505c",
+//	"#00c89f",
+//	"#E59519",
+//	"#434f75",
+//	"#C06B0F",
+//	"#4f8074",
+//	"#74f0a9",
+//
+//	/* 8 bright colors */
+//	"#4e4371",
+//	"#B0E97d",
+//	"#057358",
+//	"#118b9c",
+//	"#00c0e8",
+//	"#00c4ec",
+//	"#ee6f52",
+//	"#00816b",
+//
+//	[255] = 0,
+//
+//	/* more colors can be added after 255 to use with DefaultXX */
+//	"#cccccc",
+//	"#555555",
+//	"#008eb6", /* default foreground colour */
+//	"black", /* default background colour */
+//};
+//
+//
+///*
+// * Default colors (colorname index)
+// * foreground, background, cursor, reverse cursor
+// */
+//unsigned int defaultfg = 258;
+//unsigned int defaultbg = 259;
+//unsigned int defaultcs = 256;
+//static unsigned int defaultrcs = 257;
 
 /*
  * Default shape of cursor
