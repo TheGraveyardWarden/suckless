@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "monospace:pixelsize=16";
+static char *font = "monospace:pixelsize=12";
 static int borderpx = 2;
 
 /*
@@ -113,7 +113,7 @@ static const char *colorname[] = {
 	"#B0E97d",
 	"#057358",
 	"#118b9c",
-	"#00c0e8",
+	"#37c090", // dirs
 	"#00c4ec",
 	"#ee6f52",
 	"#00816b",
@@ -123,7 +123,7 @@ static const char *colorname[] = {
 	/* more colors can be added after 255 to use with DefaultXX */
 	"#cccccc",
 	"#555555",
-	"#008eb6", /* default foreground colour */
+	"#35b143", /* default foreground colour */
 	"black", /* default background colour */
 };
 
@@ -150,8 +150,8 @@ static unsigned int cursorshape = 2;
  * Default columns and rows numbers
  */
 
-static unsigned int cols = 85;
-static unsigned int rows = 21;
+static unsigned int cols = 70;
+static unsigned int rows = 20;
 
 /*
  * Default colour and shape of the mouse cursor
