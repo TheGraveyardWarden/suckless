@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "monospace:pixelsize=12";
+static char *font = "monospace:pixelsize=13";
 static int borderpx = 2;
 
 /*
@@ -150,7 +150,7 @@ static unsigned int cursorshape = 2;
  * Default columns and rows numbers
  */
 
-static unsigned int cols = 70;
+static unsigned int cols = 84;
 static unsigned int rows = 20;
 
 /*
