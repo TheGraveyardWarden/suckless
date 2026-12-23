@@ -151,7 +151,7 @@ static unsigned int cursorshape = 2;
  */
 
 static unsigned int cols = 84;
-static unsigned int rows = 20;
+static unsigned int rows = 26;
 
 /*
  * Default colour and shape of the mouse cursor
